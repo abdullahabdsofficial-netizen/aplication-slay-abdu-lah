@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-primary: #050505;
+  --color-secondary: #FFFFFF;
+  --color-accent: #ccff00; /* Neon Lime */
+  --color-electric-blue: #0066ff;
+  --color-charcoal: #0a0a0a;
+  --color-zinc-400: #a1a1aa;
+  --color-zinc-500: #71717a;
+  --color-zinc-600: #52525b;
+  --color-zinc-700: #3f3f46;
+  --color-zinc-800: #27272a;
+  --color-zinc-900: #18181b;
+}
+
+body {
+  @apply bg-[#050505] text-white antialiased font-sans;
+  background-color: #050505;
+  color: #FFFFFF;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccff00;
+  border-radius: 10px;
+}
+
+.glass {
+  @apply bg-black/40 backdrop-blur-xl border border-white/5;
+}
+
+.btn-primary {
+  @apply bg-white text-black px-8 py-4 font-black uppercase text-xs tracking-widest hover:bg-accent transition-all active:scale-95;
+}
+
+.btn-accent {
+  @apply bg-accent text-black px-8 py-4 font-black uppercase text-xs tracking-widest hover:bg-white transition-all active:scale-95;
+}
+
+.btn-outline {
+  @apply border border-white/20 text-white px-8 py-4 font-black uppercase text-xs tracking-widest backdrop-blur-md hover:bg-white/5 transition-all active:scale-95;
+}
+
+.input-field {
+  @apply bg-[#0a0a0a] border border-white/5 rounded-2xl px-4 py-4 focus:border-accent outline-none transition-colors text-sm;
+}
+
+.mono-label {
+  @apply font-mono text-[10px] uppercase tracking-[0.2em] text-zinc-500;
+}
+
